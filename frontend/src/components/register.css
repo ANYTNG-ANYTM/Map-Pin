@@ -1,0 +1,113 @@
+.registerContainer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  height: fit-content;
+  z-index: 20;
+  width: 320px;
+  padding: 1.5rem 1.5rem 1rem;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  display: grid;
+  gap: 1rem;
+}
+
+.registerHeader {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registerTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.registerIcon {
+  display: flex;
+  align-items: center;
+  color: #4b3fd6;
+}
+
+.registerIcon svg {
+  display: block;
+}
+
+.registerTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4b3fd6;
+  margin-bottom: 0;
+}
+
+.registerClose {
+  border: none;
+  background: transparent;
+  color: #4b3fd6;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0.25rem;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.registerClose:hover {
+  opacity: 0.75;
+}
+
+.registerForm {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.registerForm input {
+  border: none;
+  border-bottom: 2px solid #d3d3d3;
+  border-radius: 0;
+  padding: 0.5rem 0.25rem;
+  margin-bottom: 1vh;
+  background: transparent;
+  outline: none;
+}
+
+.registerForm input:focus {
+  border-bottom-color: #6b5bff;
+}
+
+.registerForm input::placeholder {
+  color: #a9a9a9;
+  font-size: 0.875rem;
+}
+
+.registerForm button {
+  margin-top: 0.25rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #6b5bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+span{
+    text-align: center;
+}
+
+.success{
+    font-size: 12px;
+    color: green;
+}
+
+.failure{
+    font-size: 12px;
+    color: red;
+}
